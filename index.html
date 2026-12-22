@@ -15,7 +15,7 @@
 <body>
   <div class="wrap">
     <header class="head">
-      <img class="logo" src="https://placehold.co/240x240/1e1610/f3c98b?text=SPIRITS" alt="شعار SPIRITS">
+      <img class="logo" src="assets/spirits-logo.jpg" alt="شعار SPIRITS">
       <h1 class="brand">SPIRITS</h1>
       <p class="sub">اختر الفرع الأقرب إليك</p>
       <a class="hotline" href="tel:15956">الخط الساخن: <b dir="ltr">15956</b></a>
@@ -40,7 +40,7 @@
       {name:'الدقي ستور',url:'https://maps.app.goo.gl/TKT6VBPFfb7876F18'},
       {name:'جمال ستور',url:'https://maps.app.goo.gl/bs6G415YKA7DgcJb7'}
     ];
-    const photo='https://placehold.co/180x140/1e1610/f3c98b?text=SPIRITS';
+    const photo='assets/branch-store.jpg';
     const list=document.getElementById('branchesList');
     branches.forEach((branch,i)=>{const card=document.createElement('article');card.className='card branch-card';card.dataset.name=branch.name;const img=document.createElement('img');img.className='store-photo';img.src=photo;img.alt='صورة فرع '+branch.name;const details=document.createElement('div');details.className='details';const label=document.createElement('div');label.innerHTML='<span class="num">فرع '+(i+1)+'</span><h2></h2>';label.querySelector('h2').textContent=branch.name;const a=document.createElement('a');a.className='loc';a.href=branch.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='⌖ لوكيشن';details.append(label,a);card.append(img,details);list.append(card)});
     document.getElementById('year').textContent=new Date().getFullYear();
